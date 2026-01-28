@@ -1,0 +1,40 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    height: 100vh;
+    width: 100vw;
+    margin: 20px;
+    flex-direction: column;
+}
+
+header {
+    display: flex;
+    background-color: aquamarine;
+    padding: 10px;
+    height: 80px;
+    width: 100vw;
+    align-items: center;
+    justify-content: center;
+}
+
+main {
+    display: flex;
+    flex-grow: 1;
+    justify-content: center;
+    align-items: center;
+}
+input{
+    flex-grow: 1;
+    border-radius: 20px 20px 20px 20px;
+}
+.pesquisa {
+    display: flex;
+    width: 500px;
+    height: 30px;
+    ;
+}
